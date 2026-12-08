@@ -1,0 +1,7 @@
+.venv
+
+user_auth_project/.env
+
+main.py
+
+.idea
